@@ -1,0 +1,214 @@
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.lua::after, .lua::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(var(--angle), rgb(48, 24, 255), rgb(3, 0, 190), transparent 20%);
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 10s spin linear infinite;
+  transition: padding 0.6s;
+}
+
+.lua:hover::after, .lua:hover::before {
+  padding: 3px;
+}
+
+.lua::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.python::after, .python::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: conic-gradient(from var(--angle), transparent 60%, rgb(255, 246, 115), rgb(60, 131, 189));
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 3s spin linear infinite;
+  transition: padding 0.6s;
+}
+
+.python:hover::after, .python:hover::before {
+  padding: 3px;
+}
+
+.python::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.html::after, .html::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(var(--angle), transparent 15%, rgb(255, 82, 13), rgb(255, 82, 13), transparent 85%);
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 5s spin linear infinite;
+  transition: padding 0.6s;
+}
+
+.html:hover::after, .html:hover::before {
+  padding: 2px;
+}
+
+.html::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.css::after, .css::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(var(--angle), transparent 23%, rgb(124, 0, 207), rgb(80, 23, 117), transparent 77%);
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 8s spin alternate-reverse infinite;
+  transition: padding 0.6s;
+}
+
+.css:hover::after, .css:hover::before {
+  padding: 2px;
+}
+
+.css::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.cplus::after, .cplus::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: conic-gradient(from var(--angle), transparent 50%, rgb(19, 69, 126), rgb(82, 135, 196), rgb(10, 37, 68));
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 2s spin linear infinite;
+  transition: padding 0.6s;
+}
+
+.cplus:hover::after, .cplus:hover::before {
+  padding: 2px;
+}
+
+.cplus::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.csharp::after, .csharp::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: conic-gradient(from var(--angle), rgb(195, 143, 255), rgb(146, 95, 204),rgb(104, 42, 175));
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 3s spin linear infinite;
+  transition: padding 0.6s;
+}
+
+.csharp:hover::after, .csharp:hover::before {
+  padding: 3px;
+}
+
+.csharp::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.javascript::after, .javascript::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: conic-gradient(from var(--angle), transparent 75%, rgb(255, 230, 0), rgb(54, 49, 0));
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 8s spin reverse infinite;
+  transition: padding 0.6s;
+}
+
+.javascript:hover::after, .javascript:hover::before {
+  padding: 3px;
+}
+
+.javascript::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+.java::after, .java::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: conic-gradient(from var(--angle), transparent 50%, rgb(61, 95, 133), rgb(255, 150, 64), rgb(45, 70, 99));
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 20px;
+  animation: 3s spin linear infinite;
+  transition: padding 0.6s;
+}
+
+.java:hover::after, .java:hover::before {
+  padding: 3px;
+}
+
+.java::before {
+  filter: blur(4px);
+  opacity: 0.5;
+}
+
+@keyframes spin {
+  from {
+    --angle: 0deg;
+  }
+  to {
+    --angle: 360deg;
+  }
+}

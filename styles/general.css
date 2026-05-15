@@ -1,0 +1,11 @@
+body {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+
+  background-color: #0D1117;
+  position: relative;
+  font-family: Roboto, Arial;
+  min-height: 100vh;
+  margin: 0;
+}

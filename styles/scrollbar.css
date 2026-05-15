@@ -1,0 +1,24 @@
+::-webkit-scrollbar {
+  width: 7px;
+  border-radius: 10px;
+
+  transition: width 0.3s;
+}
+
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px rgba(48, 55, 66, 0.6);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #30363D;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #505a64;
+}
+
+::-webkit-scrollbar:hover {
+  width: 10px;
+}

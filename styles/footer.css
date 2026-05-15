@@ -1,0 +1,30 @@
+footer {
+  background-color: #0D1117;
+
+  height: 100px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  position: ab;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+
+  z-index: 100;
+  margin-top: auto;
+  margin: 0 0 0 0;
+
+  font-family: Roboto, Arial;
+
+  border-top-width: 2px;
+  border-top-style: solid;
+  border-top-color: #30363D;
+}
+
+.footerMain {
+  color: white;
+}
