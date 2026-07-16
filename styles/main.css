@@ -1,68 +1,75 @@
 main {
-  padding: 20px;
+  padding: 30px;
   display: flex;
-  flex-direction: row;
-  justify-content: left;
-  align-items: top;
+  justify-content: center;
+  align-items: center;
 
   margin-top: 60px;
 
   overflow: auto;
 }
 
-.firstRow {
+.about-me {
   display: flex;
   justify-content: center;
-  align-items: start;
-  flex-direction: column;
-  flex-wrap: nowrap;
-  width: 1400px;
-  min-width: 600px
-}
-
-.bodyInformation {
-  display: flex;
-  justify-content: left;
   align-items: center;
 
-  flex: 1;
-  background-color: rgb(22, 27, 34);
-  padding: 12px;
-  height: 100px;
-
-  border-radius: 20px;
-
   color: #C9D1D9;
-  font-weight: 500;
-  
-  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
-  margin-bottom: 10px;
-
-  transition: scale 0.6s;
 }
 
-.bodyInformation p {
-  transition: color 0.4s, scale 0.6s;
+.about-me .info {
+  flex: 1;
 }
 
-.bodyInformation:hover {
-  scale: 1.03;
+.about-me .info .explore, .about-me .info .contact {
+  width: 150px;
+  height: 48px;
+
+  font-family: Roboto, Arial;
+  font-weight: 800;
+  font-size: 16px;
+
+  margin-right: 12px;
+
+  border-radius: 60px;
+
+  transition: scale 0.2s, box-shadow 0.2s, background-color 0.3s, color 0.3s;
 }
 
-
-.bodyInformation p:hover {
-  color: #f7fbff;
-  scale: 1.03;
-  cursor: default;
+.explore {
+  background-color: #58A6FF;
+  border: none;
+  color: #0D1117;
 }
 
-@property --angle {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: false;
+.contact {
+  background-color: transparent;
+  border: 2px solid #58A6FF;
+  color: #58A6FF;
 }
 
-.mainImg {
+.explore:hover {
+  scale: 1.04;
+  box-shadow: 0 2px black;
+}
+
+.contact:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.contact:active {
+  color: #0D1117;
+  background-color: #58A6FF;
+}
+
+.about-me .image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-me .image img {
   position: relative;
 
   border-radius: 10px;
@@ -71,126 +78,7 @@ main {
   border-width: 2px;
   border-color: #C9D1D9;
 
-  margin-right: 20px;
-
-  height: 100px;
+  height: 250px;
 
   transition: border-color 0.4s, scale 0.6s;
-}
-
-.mainImg:hover {
-  scale: 1.1;
-  border-color: #7EE787; /*#ff4545 is the red color I wanna use*/
-}
-
-.mainInfo {
-  font-size: 14px;
-  text-align: left;
-}
-
-.mainInfoGD {
-  color: lightskyblue;
-}
-
-.mainInfoWC {
-  color: lightgreen;
-}
-
-.mainInfoDB {
-  color: darksalmon;
-}
-
-.codingLangs {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  justify-content: center;
-  align-items: center;
-  flex-direction: row;
-  width: 100%;
-}
-
-.codingLangs div {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  flex: 1;
-
-  height: 140px;
-  background-color: rgb(22, 27, 34);
-  border-radius: 20px;
-  margin-left: 5px;
-  margin-right: 5px;
-  margin-top: 10px;
-  padding-left: 10px;
-  padding-right: 10px;
-
-  overflow: visible;
-
-  transition: background-color 0.9s, scale 0.3s;
-}
-
-.codingLangs div:hover {
-  background-color: rgba(22, 27, 34, 0.6);
-}
-
-.codingLangs div:hover p {
-  color: #ffffff;
-}
-
-.codingLangs div img {
-  height: 40px;
-}
-
-.codingLangs div p {
-  color: #C9D1D9;
-  font-family: Roboto, Arial;
-  font-weight: 600;
-  margin-left: 10px;
-  font-size: 14px;
-
-  pointer-events: none;
-
-  transition: color 0.4s;
-}
-
-.lua {
-  position: relative;
-}
-
-.python {
-  position: relative;
-}
-
-.html {
-  position: relative;
-}
-
-.css {
-  position: relative;
-}
-
-.cplus {
-  position: relative;
-}
-
-.csharp {
-  position: relative;
-}
-
-.javascript {
-  position: relative;
-}
-
-.java {
-  position: relative;
-}
-
-.anotherThing {
-  width: 800px;
-  height: 400px;
-  background-color: #161B22;
-  margin-left: 20px;
-  right: 40px;
-  border-radius: 20px;
 }

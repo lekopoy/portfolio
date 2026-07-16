@@ -23,10 +23,13 @@ header {
   font-family: Roboto, Arial;
 }
 
-header button {
+header a {
   background-color: transparent;
   border-width: 0;
   font-weight: 700;
+
+  font-size: 14px;
+
   padding-right: 10px;
 
   text-decoration: underline transparent;
@@ -34,11 +37,11 @@ header button {
   text-underline-offset: 5px;
 
   transition: text-decoration 0.2s, color 0.3s;
-  color: #2EA043;
+  color: #3e98ff;
 }
 
-header button:hover {
-  color: #7EE787; /* or use #3FB950 as it's darker */
+header a:hover {
+  color: #77b7ff; /* or use #3FB950 as it's darker */
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 5px;
