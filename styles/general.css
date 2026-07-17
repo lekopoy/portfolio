@@ -1,9 +1,4 @@
 body {
-  display: flex;
-  justify-content: space-between;
-  flex-direction: column;
-
-  /*background-image: url(../images/haikei-steps.svg);*/
   background-color: #0D1117;
 
   position: relative;
