@@ -54,6 +54,7 @@ header a:hover {
   align-items: center;
   padding: 8px;
   font-weight: 600;
+  font-family: "JetBrains Mono", Roboto, Arial;
 
   pointer-events: none;
 }
