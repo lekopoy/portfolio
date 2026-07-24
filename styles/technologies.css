@@ -51,6 +51,57 @@
   border-radius: 60px;
 
   background-color: #0a0d11;
+  
+  cursor: pointer;
+
+  transition: scale 0.5s, background-color 0.5s, color 0.5s, border-radius 0.5s, font-weight 0.5s;
+}
+
+.technology-block .block:hover {
+  scale: 1.02;
+  border-radius: 40px;
+  background-color: #050708;
+  color: #e8eef3;
+  font-weight: 800;
+}
+
+
+.block:hover::after, .block:hover::before {
+  content: '';
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  padding: 1px;
+  border-radius: 40px;
+  animation: 4s spin linear infinite;
+}
+
+.lua:hover::after, .lua:hover::before {
+  background-image: linear-gradient(var(--angle), rgb(21, 11, 114), rgb(2, 0, 75), transparent 40%);
+}
+
+.python:hover::after, .python:hover::before {
+  background-image: conic-gradient(from var(--angle), transparent 60%, rgb(112, 108, 50), rgb(30, 67, 97));
+  animation: 3s spin linear infinite;
+}
+
+.html:hover::after, .html:hover::before {
+  background-image: linear-gradient(var(--angle), transparent 15%, rgb(255, 82, 13), rgb(255, 82, 13), transparent 85%);
+  animation: 5s spin linear infinite;
+}
+
+.css:hover::after, .css:hover::before {
+  background-image: linear-gradient(var(--angle), transparent 23%, rgb(82, 122, 255), rgb(30, 64, 255), transparent 77%);
+  animation: 8s spin alternate-reverse infinite;
+}
+
+.javascript:hover::after, .javascript:hover::before {
+  background-image: conic-gradient(from var(--angle), transparent 75%, rgb(255, 230, 0), rgb(54, 49, 0));
+  animation: 8s spin reverse infinite;
 }
 
 .technologies .technology-block img {
@@ -67,4 +118,13 @@
   /*filter: brightness(0) invert(1); filters the image to white */
   border-radius: 50%;
   background-color: white;
+}
+
+@keyframes spin {
+  from {
+    --angle: 0deg;
+  }
+  to {
+    --angle: 360deg;
+  }
 }
