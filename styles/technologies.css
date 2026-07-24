@@ -1,0 +1,63 @@
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.technologies {
+  width: 100%;
+  height: 20vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.technologies .main {
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.technologies .main .coding-langs {
+  width: 90%;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 150px;
+
+  gap: 10px;
+  justify-items: center;
+
+  padding: 20px;
+}
+
+.coding-langs .block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 5px;
+  height: 140px;
+
+  border-radius: 60px;
+
+  background-color: #0a0d11;
+}
+
+.technologies .coding-langs img {
+  width: 80px;
+  margin-right: 10px;
+  margin-left: 10px;
+}
+
+.coding-langs .github img {
+  /*filter: brightness(0) invert(1); filters the image to white */
+  border-radius: 50%;
+  background-color: white;
+}
