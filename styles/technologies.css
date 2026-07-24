@@ -23,13 +23,16 @@
   flex-direction: column;
 }
 
-.technologies .main .coding-langs {
+.technologies .main .technology-block {
   width: 90%;
+}
+
+.technology-block .coding-section, .technology-block .tools-section, .technology-block .oS-section {
+  width: 100%;
 
   display: grid;
 
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto 150px;
 
   gap: 10px;
   justify-items: center;
@@ -37,7 +40,7 @@
   padding: 20px;
 }
 
-.coding-langs .block {
+.technology-block .block {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -50,13 +53,17 @@
   background-color: #0a0d11;
 }
 
-.technologies .coding-langs img {
+.technologies .technology-block img {
   width: 80px;
-  margin-right: 10px;
+  margin-right: 15px;
   margin-left: 10px;
 }
 
-.coding-langs .github img {
+.windows img {
+  border-radius: 15px;
+}
+
+.technology-block .github img {
   /*filter: brightness(0) invert(1); filters the image to white */
   border-radius: 50%;
   background-color: white;
