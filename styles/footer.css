@@ -1,30 +1,135 @@
 footer {
-  background-color: #0D1117;
+  background-color: #0a0d11;
+  height: 40vh;
 
-  height: 100px;
-
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-
-  position: ab;
+  position: relative;
   bottom: 0;
   left: 0;
   right: 0;
 
+  margin-top: 120vh;
 
-  z-index: 100;
-  margin-top: auto;
-  margin: 0 0 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 
-  font-family: Roboto, Arial;
-
-  border-top-width: 2px;
-  border-top-style: solid;
-  border-top-color: #30363D;
+  padding: 4vh 8vw;
 }
 
-.footerMain {
-  color: white;
+footer .contact-container {
+  background-color: #0D1117;
+  box-shadow: 2px 2px #58A6FF;
+
+  width: 40%;
+  height: 80%;
+
+  border-radius: 50% 10%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer .contact-container .content {
+  height: 90%;
+  width: 60%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  margin-bottom: 20px;
+}
+
+footer .contact-container h3 {
+  margin-top: 0;
+}
+
+footer .contact-container .name-email {
+  margin-top: 4px;
+  display: flex;
+  gap: 16px;
+}
+
+footer .contact-container .name-email .contact-input {
+  height: 38px;
+  width: 220px;
+  background-color: #1e293b; 
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 15px;
+  padding: 0 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+}
+
+footer .inq-sub {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+footer .inquiry {
+  background-color: #1e293b;
+
+  border: 1px solid #334155;
+  border-radius: 8px;
+
+  color: #f8fafc;
+
+  font-size: 15px;
+
+  padding: 0 10px;
+
+  outline: none;
+
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+
+  height: 38px;
+  width: 280px;
+  border-radius: 4px;
+
+  vertical-align: top;
+  field-sizing: content;
+  white-space: normal;
+
+  line-height: 1.6;
+  text-align: left;
+  word-break: break-word;
+}
+
+footer .contact-container button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+
+  width: 160px;
+  height: 38px;
+
+  font-family: "JetBrains Mono", Roboto, Arial;
+  font-weight: 800;
+  font-size: 14px;
+
+  background-color: transparent;
+  border: 2px solid #58A6FF;
+  color: #58A6FF;
+
+  border-radius: 60px;
+
+  transition: scale 0.2s, box-shadow 0.2s, background-color 0.3s, color 0.3s, opacity 0.3s;
+}
+
+footer .contact-container button:hover {
+  color: #0D1117;
+  background-color: #58A6FF;
+}
+
+footer .contact-container button:active {
+  opacity: 0.7;
+  scale: 0.96;
 }
