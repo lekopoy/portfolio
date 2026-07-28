@@ -147,7 +147,7 @@ main {
 }
 
 .social i {
-  font-size: 20px;
+  font-size: clamp(12px, 1.25rem, 28px);
 }
 
 .social1 {

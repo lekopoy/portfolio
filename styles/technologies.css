@@ -57,6 +57,10 @@
   transition: scale 0.5s, background-color 0.5s, color 0.5s, border-radius 0.5s, font-weight 0.5s;
 }
 
+.technology-block .block p {
+  font-size: clamp(10px, 0.825vw, 16px);
+}
+
 .technology-block .block:hover {
   scale: 1.02;
   border-radius: 40px;
@@ -126,5 +130,50 @@
   }
   to {
     --angle: 360deg;
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .technology-block .block p {
+    margin-left: 0;
+  }
+  .technology-block .block img {
+    margin-right: 6px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .technology-block .block p {
+    font-size: clamp(12px, 0.835vw, 18px);
+  }
+  .technology-block .coding-section, .technology-block .tools-section, .technology-block .oS-section {
+    width: 100%;
+
+    grid-template-columns: 1fr;
+    gap: 10px;
+
+    padding: 10px;
+  }
+  .technology-block .block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+
+    padding: 5px;
+    height: 140px;
+  }
+  .technologies .main .technology-block {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0;
+  }
+  .technologies {
+    height: 800px;
+    overflow-y: auto;
   }
 }

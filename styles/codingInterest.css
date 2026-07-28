@@ -4,7 +4,7 @@
   justify-content: space-between;
 
   width: 90%;
-  margin: 12px;
+  margin: clamp(6px, 0.63vw, 18px);
   padding: 0 50px 0 50px;
 
   color: #C9D1D9;
@@ -17,11 +17,11 @@
   flex-direction: column;
 
   max-width: 30%;
-  padding: 5px;
+  padding: clamp(5px, 0.5vw, 20px);
 }
 
 .coding-interest .wrapper h1 {
-  margin-bottom: 12px;
+  margin-bottom: clamp(6px, 0.63vw, 18px);
 }
 
 .coding-interest .wrapper p {

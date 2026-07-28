@@ -28,7 +28,7 @@ header a {
   border-width: 0;
   font-weight: 700;
 
-  font-size: 14px;
+  font-size: clamp(8px, 0.875rem, 18px);
 
   padding-right: 10px;
 

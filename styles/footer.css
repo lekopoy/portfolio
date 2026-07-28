@@ -1,13 +1,13 @@
 footer {
   background-color: #0a0d11;
-  height: 40vh;
+  height: clamp(200px, 40vh, 500px);
 
   position: relative;
   bottom: 0;
   left: 0;
   right: 0;
 
-  margin-top: 120vh;
+  margin-top: clamp(1000px, 120vh, 1200px);
 
   display: flex;
   justify-content: space-between;
@@ -54,12 +54,12 @@ footer .contact-container .name-email {
 
 footer .contact-container .name-email .contact-input {
   height: 38px;
-  width: 220px;
+  width: clamp(155px, 11.5vw, 260px);
   background-color: #1e293b; 
   border: 1px solid #334155;
   border-radius: 8px;
   color: #f8fafc;
-  font-size: 15px;
+  font-size: clamp(8px, 0.9375rem, 20px);
   padding: 0 10px;
   outline: none;
   box-sizing: border-box;
@@ -80,7 +80,7 @@ footer .inquiry {
 
   color: #f8fafc;
 
-  font-size: 15px;
+  font-size: clamp(8px, 0.9375rem, 20px);
 
   padding: 0 10px;
 
@@ -90,16 +90,8 @@ footer .inquiry {
   transition: all 0.2s ease-in-out;
 
   height: 38px;
-  width: 280px;
+  width: clamp(200px, 14.6vw, 330px);
   border-radius: 4px;
-
-  vertical-align: top;
-  field-sizing: content;
-  white-space: normal;
-
-  line-height: 1.6;
-  text-align: left;
-  word-break: break-word;
 }
 
 footer .contact-container button {
@@ -108,12 +100,12 @@ footer .contact-container button {
   justify-content: center;
   gap: 2px;
 
-  width: 160px;
+  width: clamp(100px, 8.38vw, 200px);
   height: 38px;
 
   font-family: "JetBrains Mono", Roboto, Arial;
   font-weight: 800;
-  font-size: 14px;
+  font-size: clamp(8px, 0.875rem, 18px);
 
   background-color: transparent;
   border: 2px solid #58A6FF;
@@ -132,4 +124,65 @@ footer .contact-container button:hover {
 footer .contact-container button:active {
   opacity: 0.7;
   scale: 0.96;
+}
+
+@media screen and (max-width: 1500px) {
+  footer .contact-container button {
+    font-size: clamp(10px, 0.875rem, 18px);
+  }
+  footer .inquiry {
+    font-size: clamp(8px, 0.9375rem, 20px);
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  footer .contact-container .name-email {
+    gap: 8px;
+  }
+}
+
+@media screen and (max-width: 1150px) {
+  footer .contact-container {
+    border-radius: 40% 10%;
+  }
+  footer {
+    margin-top: 5vh;
+  }
+}
+
+@media screen and (max-width: 1020px) {
+  footer .contact-container button {
+    width: clamp(80px, 6vw, 100px);
+    font-size: clamp(10px, 0.85rem, 14px);
+    width: 120px;
+  }
+  footer .inquiry, footer .contact-container .name-email .contact-input {
+    font-size: clamp(8px, 0.9375rem, 20px);
+    width: 180px;
+    border-radius: 8px;
+  }
+  footer .inq-sub {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  footer .contact-container .name-email {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  footer .contact-container {
+    border-radius: 30% 5%;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  footer .contact-container {
+    display: none;
+  }
 }
