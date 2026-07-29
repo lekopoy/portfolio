@@ -28,3 +28,27 @@
   margin-top: 0;
   font-family: Roboto, Arial;
 }
+
+@media screen and (max-width: 1340px) {
+  .coding-interest .wrapper p {
+    font-size: clamp(12px, 1vw, 16px);
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .coding-interest {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .coding-interest .wrapper {
+    margin: 0;
+
+    max-width: 95%;
+    padding: clamp(5px, 0.5vw, 20px);
+  }
+  .coding-interest .wrapper p {
+    padding: 5px;
+    font-size: clamp(16px, 1.5vw, 32px);
+  }
+}

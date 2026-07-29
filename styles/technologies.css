@@ -133,18 +133,29 @@
   }
 }
 
-@media screen and (max-width: 1250px) {
+@media screen and (max-width: 1450px) {
   .technology-block .block p {
-    margin-left: 0;
-  }
-  .technology-block .block img {
-    margin-right: 6px;
+    font-size: clamp(12px, 0.8vw, 18px);
+    padding: 6px;
   }
 }
 
-@media screen and (max-width: 1100px) {
+@media screen and (max-width: 1340px) {
+  .technology-block .block p {
+    font-size: clamp(11px, 0.78vw, 18px);
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .technology-block .block img {
+    width: 60px;
+  }
+}
+
+@media screen and (max-width: 1150px) {
   .technology-block .block p {
     font-size: clamp(12px, 0.835vw, 18px);
+    padding: 2px;
   }
   .technology-block .coding-section, .technology-block .tools-section, .technology-block .oS-section {
     width: 100%;
@@ -175,5 +186,39 @@
   .technologies {
     height: 800px;
     overflow-y: auto;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .technology-block .block img {
+    width: 50px;
+    margin-right: 6px;
+    margin-left: 6px;
+  }
+  .technology-block .block p {
+    font-size: clamp(10px, 0.8vw, 16px);
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .technology-block .block img {
+    width: 45px;
+  }
+  .technology-block .block p {
+    font-size: clamp(8px, 0.8vw, 16px);
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .technology-block .block {
+    width: 90%;
+  }
+  .technology-block .block img {
+    width: 100px;
+  }
+  .technology-block .block p {
+    display: none;
   }
 }
