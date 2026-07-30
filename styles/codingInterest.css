@@ -52,3 +52,9 @@
     font-size: clamp(16px, 1.5vw, 32px);
   }
 }
+
+@media screen and (max-width: 768px) {
+  .coding-interest .wrapper p {
+    text-align: center;
+  }
+}
