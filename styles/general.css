@@ -19,4 +19,8 @@ button {
   cursor: pointer;
 }
 
+.stop-scroll {
+  overflow: hidden;
+}
+
 /* 640px, 768px, 1024px, 1280px, 1536px */

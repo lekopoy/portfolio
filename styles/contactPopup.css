@@ -1,0 +1,184 @@
+.contact-pop-up:not([open]) {
+  display: none;
+}
+
+.contact-pop-up {
+  overflow-y: hidden;
+  background-color: rgba(13, 17, 23, 0.4);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 0 10px #58A6FF;
+
+  width: 350px;
+  height: 0px;
+
+  border: none;
+  border-radius: 8% 10%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: height 0.8s;
+}
+
+.contact-pop-up[open] {
+  height: 350px;
+}
+
+.contact-pop-up .content {
+  height: 90%;
+  width: 90%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  margin-bottom: 20px;
+}
+
+.contact-pop-up h2 {
+  margin-top: 0;
+  color: #C9D1D9;
+}
+
+.contact-pop-up .exit {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  border-radius: 10px;
+  text-align: center;
+  align-self: flex-end;
+}
+
+.contact-pop-up .name-email {
+  margin-top: 4px;
+  display: flex;
+  gap: 16px;
+}
+
+.contact-pop-up .name-email .contact-input {
+  height: 38px;
+  width: 155px;
+  background-color: #1e293b; 
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: clamp(8px, 0.9375rem, 20px);
+  padding: 0 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+}
+
+.contact-pop-up .inq-sub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  margin-top: 18px;
+}
+
+.contact-pop-up .inquiry {
+  background-color: #1e293b;
+
+  border: 1px solid #334155;
+  border-radius: 8px;
+
+  color: #f8fafc;
+
+  font-size: clamp(8px, 0.9375rem, 20px);
+
+  padding: 0 10px;
+
+  outline: none;
+
+  box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
+
+  height: 38px;
+  width: 325px;
+  border-radius: 4px;
+}
+
+.contact-pop-up button {
+  display: block;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+
+  width: 250px;
+  height: 38px;
+
+  font-family: "JetBrains Mono", Roboto, Arial;
+  font-weight: 800;
+  font-size: clamp(8px, 0.875rem, 18px);
+
+  background-color: transparent;
+  border: 2px solid #58A6FF;
+  color: #58A6FF;
+
+  border-radius: 60px;
+
+  transition: scale 0.2s, box-shadow 0.2s, background-color 0.3s, color 0.3s, opacity 0.3s;
+}
+
+.contact-pop-up button:hover {
+  color: #0D1117;
+  background-color: #58A6FF;
+}
+
+.contact-pop-up button:active {
+  opacity: 0.7;
+  scale: 0.96;
+}
+
+@media screen and (max-width: 1536px) {
+   .contact-pop-up button {
+    font-size: clamp(10px, 0.875rem, 18px);
+  }
+   .contact-pop-up .inquiry {
+    font-size: clamp(8px, 0.9375rem, 20px);
+  }
+}
+
+@media screen and (max-width: 1280px) {
+   .contact-pop-up .name-email {
+    gap: 8px;
+  }
+   .contact-pop-up {
+    border-radius: 5% 10%;
+  }
+  .contact-pop-up button {
+    border-radius: 10px;
+  }
+}
+
+@media screen and (max-width: 1020px) {
+   .contact-pop-up button {
+    width: clamp(80px, 6vw, 100px);
+    font-size: clamp(10px, 0.85rem, 14px);
+    width: 240px;
+  }
+   .contact-pop-up .inquiry,  .contact-pop-up .name-email .contact-input {
+    font-size: clamp(8px, 0.9375rem, 20px);
+    width: 160px;
+    border-radius: 8px;
+  }
+   .contact-pop-up .inq-sub {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .contact-pop-up .inquiry {
+    width: 328px;
+  }
+   .contact-pop-up .contact-pop-up .name-email {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+  }
+}
