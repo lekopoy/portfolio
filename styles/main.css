@@ -14,7 +14,7 @@ main {
   padding-top: 50px;
 
   width: 100%;
-  height: 70vh;
+  min-height: 70vh;
 
   color: #C9D1D9;
   background-color: #0a0d11;
@@ -160,4 +160,44 @@ main {
 
 .social3 {
   color: #ffffff;
+}
+
+@media screen and (max-width: 1280px) {
+  .intro-me .image .img {
+    position: relative;
+
+    height: 300px;
+    width: 300px;
+
+    transition: border-color 0.4s, scale 0.6s;
+  }
+  .intro-me .info h1 {
+    font-size: clamp(28px, 2vw, 32px);
+  }
+  .intro-me .info p {
+    font-size: clamp(12px, 1vw, 14px);
+  }
+  .intro-me .info .explore, .intro-me .info .contact {
+    width: 140px;
+    height: 40px;
+
+    font-size: 11px;
+
+    margin-right: 4px;
+
+    border-radius: 10px;
+  }
+  .social {
+    height: 25px;
+    width: 25px;
+
+    margin-top: 12px;
+    margin-right: 3px;
+
+    border-radius: 24px;
+    border: 2px solid #58A6FF;
+  }
+  .social i {
+    font-size: 1rem;
+  }
 }
