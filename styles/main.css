@@ -14,7 +14,7 @@ main {
   padding-top: 50px;
 
   width: 100%;
-  min-height: 70vh;
+  min-height: 100vh;
 
   color: #C9D1D9;
   background-color: #0a0d11;
@@ -188,16 +188,79 @@ main {
     border-radius: 10px;
   }
   .social {
-    height: 25px;
-    width: 25px;
-
-    margin-top: 12px;
     margin-right: 3px;
 
     border-radius: 24px;
     border: 2px solid #58A6FF;
   }
-  .social i {
-    font-size: 1rem;
+}
+
+@media screen and (max-width: 1024px) {
+  .intro-me {
+    flex-direction: column-reverse;
+  }
+  .intro-me .image .img {
+    height: 300px;
+    width: 700px;
+  }
+  .intro-me .info {
+    padding: 0 50px 50px 50px;
+    align-items: center;
+  }
+  .intro-me .info h1 {
+    font-size: 32px;
+  }
+  .intro-me .info p {
+    font-size: 16px;
+  }
+  .intro-me .info {
+    text-align: center;
+  }
+  .intro-me .info .explore, .intro-me .info .contact {
+    width: 170px;
+    height: 48px;
+    font-size: 14px;
+  }
+  .social {
+    margin-right: 6px;
+
+    border-radius: 8px;
+    border: 2px solid #58A6FF;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .intro-me {
+    flex-direction: column-reverse;
+  }
+  .intro-me .image .img {
+    height: 300px;
+    width: 500px;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .intro-me .info .explore, .intro-me .info .contact {
+    border-radius: 200px;
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+    font-size: 16px;
+  }
+  .intro-me .info .contact {
+    margin: 14px auto 0px;
+  }
+  .intro-me .info .explore i, .intro-me .info .contact i {
+    vertical-align: middle;
+  }
+  .social {
+    margin-top: 1px;
+  }
+  .intro-me .image .img {
+    height: 300px;
+    width: 300px;
+  }
+  .intro-me .image .img::before {
+    background-image: url('../images/meAgain.png');
   }
 }

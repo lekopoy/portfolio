@@ -69,3 +69,12 @@ header a:hover {
 .my-name p span {
   color: #58A6FF;
 }
+
+@media screen and (max-width: 640px) {
+  header {
+    padding-right: 40px;
+  }
+  header a {
+    font-size: 12px;
+  }
+}
