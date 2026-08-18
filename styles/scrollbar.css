@@ -12,13 +12,16 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #0e7effee;
+  background: #0c2541ad;
   border: 1px solid #0a0d11;
   border-radius: 10px;
+
+  transition: background 0.3s;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #3e98ff;
+  background: #0e62c2;
+  width: 8px;
 }
 
 ::-webkit-scrollbar:hover {
