@@ -56,7 +56,7 @@
   
   cursor: pointer;
 
-  transition: scale 0.5s, background-color 0.5s, color 0.5s, border-radius 0.5s, font-weight 0.5s;
+  transition: scale 0.5s, background-color 0.5s, color 0.5s, border-radius 0.5s, font-weight 0.5s, border-color 0.5s;
 }
 
 .technology-block .block p {
@@ -109,6 +109,17 @@
 .javascript:hover::after, .javascript:hover::before {
   background-image: conic-gradient(from var(--angle), transparent 75%, rgb(255, 230, 0), rgb(54, 49, 0));
   animation: 8s spin reverse infinite;
+}
+
+.c:hover::after, .c:hover::before {
+  background-image: conic-gradient(from var(--angle), transparent 55%, rgb(125, 145, 167), rgb(128, 150, 153));
+  animation: 8s spin linear infinite;
+}
+
+.cplusplus:hover::after, .cplusplus:hover::before {
+  background-image: linear-gradient(var(--angle), rgb(19, 69, 126), rgb(82, 135, 196));
+  border: 2px solid rgb(104, 171, 248);
+  animation: 6s spin linear infinite;
 }
 
 .technologies .technology-block img {
