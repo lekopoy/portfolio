@@ -42,6 +42,8 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
+
+    padding: 0 25px;
   }
   .coding-interest .wrapper {
     margin: 0;
@@ -56,6 +58,9 @@
 }
 
 @media screen and (max-width: 768px) {
+  .coding-interest {
+    padding: 0 10px;
+  }
   .coding-interest .wrapper p {
     text-align: center;
   }

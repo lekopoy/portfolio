@@ -72,7 +72,10 @@ header a:hover {
 
 @media screen and (max-width: 640px) {
   header {
-    padding-right: 26px;
+    padding-right: 12px;
+  }
+  header a {
+    padding-right: 5px;
   }
   header a {
     font-size: 12px;
