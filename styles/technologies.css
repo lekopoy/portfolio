@@ -138,6 +138,14 @@
   background-color: white;
 }
 
+.technology-block .extra-container {
+  display: none;
+}
+
+.technology-block .extra-container img {
+  width: 60px;
+}
+
 @keyframes spin {
   from {
     --angle: 0deg;
@@ -148,18 +156,25 @@
 }
 
 @media screen and (max-width: 1536px) {
+  .technology-block .block {
+    height: fit-content;
+    min-height: 160px;
+  }
   .technology-block .block p {
-    font-size: clamp(11px, 0.73vw, 14px);
+    font-size: clamp(13px, 0.73vw, 14px);
     padding: 4px;
   }
 }
 
 @media screen and (max-width: 1280px) {
+  .technology-block .block {
+    min-height: 160px;
+  }
   .technology-block .block img {
     width: 60px;
   }
   .technology-block .block p {
-    font-size: clamp(12px, 0.835vw, 18px);
+    font-size: clamp(14px, 0.835vw, 18px);
     padding: 2px;
   }
   .technology-block .coding-section, .technology-block .tools-section, .technology-block .oS-section {
@@ -195,35 +210,76 @@
 }
 
 @media screen and (max-width: 1024px) {
+  .technology-block .block {
+    min-height: 180px;
+  }
   .technology-block .block img {
     width: 50px;
     margin-right: 6px;
     margin-left: 6px;
   }
   .technology-block .block p {
-    font-size: clamp(10px, 0.8vw, 16px);
+    height: 90%;
+    font-size: clamp(14px, 0.8vw, 16px);
     padding: 10px;
   }
 }
 
 @media screen and (max-width: 640px) {
+  .technology-block .block {
+    min-height: 280px;
+    flex-direction: column;
+    justify-content: space-evenly;
+  }
   .technology-block .block img {
-    width: 45px;
+    display: none;
+    width: 60px;
+  }
+  .technology-block .extra-container {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+  }
+  .technology-block .extra-container img {
+    display: inline;
   }
   .technology-block .block p {
-    font-size: clamp(10px, 0.8vw, 16px);
+    font-size: clamp(14px, 0.8vw, 16px);
     padding: 10px;
+    text-align: center;
   }
 }
 
-@media screen and (max-width: 440px) {
+@media screen and (max-width: 520px) {
   .technology-block .block {
     width: 90%;
+    min-height: 360px;
+    gap: 4px;
   }
-  .technology-block .block img {
-    width: 100px;
+  .technology-block .extra-container {
+    align-self: center;
+    gap: 4px;
+  }
+  .technology-block .extra-container h1 {
+    font-size: 40px;
   }
   .technology-block .block p {
-    display: none;
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .technology-block .extra-container {
+    width: 90%;
+  }
+  .technology-block .extra-container {
+    align-self: center;
+    gap: 4px;
+  }
+  .technology-block .extra-container h1 {
+    font-size: 28px;
   }
 }
