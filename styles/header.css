@@ -1,8 +1,9 @@
 header {
   background-color: #0D1117;
 
-  min-height: 3.79vh;
-  max-height: 3.8vh;
+  min-height: 35px;
+  height: 3.79vh;
+  max-height: 47px;
 
   display: flex;
   flex-direction: row;
