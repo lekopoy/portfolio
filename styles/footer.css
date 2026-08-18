@@ -28,6 +28,8 @@ footer .hyperlinks h4 {
   text-align: center;
   border-radius: 10px;
 
+  font-size: 18px;
+
   width: 240px;
 
   color: #000000;
@@ -85,13 +87,23 @@ footer .hyperlinks a:hover {
 }
 
 @media screen and (max-width: 1020px) {
-
+  footer .hyperlinks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 24px;
+  }
+  footer .hyperlinks h4 {
+    text-align: start;
+  }
 }
 
-@media screen and (max-width: 900px) {
-
-}
-
-@media screen and (max-width: 650px) {
-
+@media screen and (max-width: 640px) {
+  footer .hyperlinks {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  footer .hyperlinks h4 {
+    text-align: start;
+  }
 }
