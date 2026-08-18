@@ -8,6 +8,8 @@ body {
 
   font-family: "Fira Code", Arial;
   min-height: 100dvh;
+  overflow-x: hidden;
+  box-sizing: border-box;
   margin: 0;
 }
 
