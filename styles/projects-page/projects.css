@@ -67,9 +67,9 @@ input:focus {
 }
 
 .project-card:hover {
-  background-color: rgb(196, 194, 194);
+  background-color: rgb(8, 12, 17);
   box-shadow: 4px 4px 10px #026eeb;
-  color: black;
+  color: rgb(240, 239, 239);
   cursor: pointer;
 }
 
