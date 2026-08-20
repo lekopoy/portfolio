@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="styles/general.css">
     <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/projects.css">
     <link rel="stylesheet" href="styles/footer.css">
 
 </head>
@@ -18,17 +19,75 @@
         </p>
       </div>
       <div>
-        <button onclick="alert('You are home');">Home</button>
+        <a href="">Home</a>
 
-        <button>About</button>
+        <a href="">About</a>
 
         <a href="projects.html">Projects</a>
       </div>
     </header>
 
+    <div class="search-and-tags">
+      <input type="search" placeholder="Search">
+    </div>
+    <main>
+      <section class="projects">
+        <div class="project-card">
+          <img class="project-image" src="images/gameplay.png" alt="">
+          <div class="info">
+            <h1>Flappy Bird</h1>
+            <p>This is a flappy bird game coded in python</p>
+            <div class="tags">
+              <div class="tag">
+                <img src="images/python-original.svg" alt="">
+                <h6>Python</h6>
+              </div>
+              <div class="tag">
+                <img src="images/lua-original.svg" alt="">
+                <h6>Lua</h6>
+              </div>
+              <div class="tag">
+                <img src="images/cplusplus-original.svg" alt="">
+                <h6>C++</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
     <footer>
-      <div class="footerMain">
-        Hello THIS IS A TEST
+      <div class="hyperlinks">
+        <div>
+          <h4>Page Navagation</h4>
+          <nav>
+            <ul>
+              <li><a href="#hero">Top</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#tech">Technologies</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div>
+          <h4>Projects</h4>
+          <nav>
+            <ul>
+              <li><a href="#">Projects Page</a></li>
+              <li><a href="">Flappy Bird</a></li>
+              <li><a href="">School Website Remake</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div>
+          <h4>Socials</h4>
+          <nav>
+            <ul>
+              <li><a href="https://www.youtube.com/@lekopoy" target="_blank">YouTube</a></li>
+              <li><a href="https://x.com/Nothis16" target="_blank">Twitter</a></li>
+              <li><a href="https://github.com/lekopoy" target="_blank">GitHub</a></li>
+            </ul>
+          </nav>
+        </div>
       </div>
     </footer>
 </body>

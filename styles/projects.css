@@ -1,0 +1,85 @@
+.search-and-tags {
+  margin-top: 80px;
+  margin-left: 10px;
+}
+
+input {
+  width: 500px;
+  height: 40px;
+
+  background-color: rgb(41, 41, 41);
+}
+
+.projects {
+  margin-top: 25px;
+  padding: 10px;
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  flex-direction: column;
+}
+
+.project-card {
+  min-width: 600px;
+  padding: 10px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+
+  gap: 12px;
+
+  background-color: #0a0d11;
+}
+
+.project-card .project-image {
+  width: 125px;
+  height: 125px;
+  object-fit: cover;
+}
+
+.project-card .info {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+}
+
+.project-card .info h1 {
+  margin: 6px 0;
+}
+
+.project-card .info p {
+  margin-top: 6px;
+}
+
+.tags {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+
+  gap: 4px;
+}
+
+.tag {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+
+  padding: 2px;
+
+  height: 20px;
+  min-width: 45px;
+
+  gap: 2px;
+
+  background-color: #0D1117;
+  box-shadow: 2px 2px #020202;
+}
+
+.tag h6 {
+  margin-right: 5px;
+}
+
+.tag img {
+  width: 20px;
+}
