@@ -1,0 +1,14 @@
+{
+    "1" : {
+        "name" : "Flappy Bird",
+        "image" : "flappyBird.png",
+        "description" : "The is a Flappy Bird clone coded in Python. It uses the Pygame framework to run.",
+        "tags" : ["Python", "Pygame", "2d-game"]
+    },
+    "2" : {
+        "name" : "LMS",
+        "image" : "flappyBird.png",
+        "description" : "The is a Flappy Bird clone coded in Python. It uses the Pygame framework to run.",
+        "tags" : ["HTML", "CSS", "JavaScript"]
+    }
+}

@@ -44,7 +44,7 @@ input:focus {
   margin-top: 25px;
   padding: 20px;
   display: grid;
-  gap: 12px;
+  gap: 24px;
   grid-template-columns: 1fr 1fr 1fr;
 }
 
