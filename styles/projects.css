@@ -12,19 +12,19 @@ input {
 
 .projects {
   margin-top: 25px;
-  padding: 10px;
-  display: flex;
-  justify-content: start;
-  align-items: start;
-  flex-direction: column;
+  padding: 20px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr 1fr;
 }
 
 .project-card {
-  min-width: 600px;
   padding: 10px;
   display: flex;
   justify-content: start;
   align-items: center;
+
+  min-height: 160px;
 
   gap: 12px;
 
@@ -32,14 +32,16 @@ input {
 }
 
 .project-card .project-image {
-  width: 125px;
-  height: 125px;
   object-fit: cover;
+  width: 125px;
+  height: 160px;
 }
 
 .project-card .info {
+  flex: 1;
+  height: 100%;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: start;
   flex-direction: column;
 }
@@ -50,6 +52,10 @@ input {
 
 .project-card .info p {
   margin-top: 6px;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  white-space: normal;
 }
 
 .tags {
