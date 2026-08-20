@@ -1,13 +1,43 @@
+body {
+  padding-top: 60px;
+}
+
 .search-and-tags {
-  margin-top: 80px;
-  margin-left: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 input {
   width: 500px;
   height: 40px;
 
-  background-color: rgb(41, 41, 41);
+  background-color: #aacffa;
+  color: #0a0d11;
+
+  font-family: "Fira Code", "JetBrains Mono", Arial;
+  font-weight: 500;
+
+  border-radius: 12px;
+  box-shadow: 0 0 20px #000000;
+  border: none;
+  outline: none;
+
+  padding: 0 10px;
+
+  transition: border-radius 0.3s, background-color 0.3s;
+}
+
+input:hover {
+  border-radius: 24px 16px;
+  background-color: #aacffaa1;
+  color: white;
+}
+
+input:focus {
+  border-radius: 24px 16px;
+  background-color: #aacffaa1;
+  color: white;
 }
 
 .projects {
@@ -29,12 +59,26 @@ input {
   gap: 12px;
 
   background-color: #0a0d11;
+  box-shadow: 2px 2px 10px #58A6FF;
+
+  border-radius: 40px;
+
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  background-color: rgb(196, 194, 194);
+  box-shadow: 4px 4px 10px #026eeb;
+  color: black;
+  cursor: pointer;
 }
 
 .project-card .project-image {
   object-fit: cover;
   width: 125px;
   height: 160px;
+  border-radius: 40px;
+  border: 2px solid #0f1214;
 }
 
 .project-card .info {
@@ -48,6 +92,13 @@ input {
 
 .project-card .info h1 {
   margin: 6px 0;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none; 
+}
+
+.project-card .info h1:hover {
+  text-decoration: underline;
 }
 
 .project-card .info p {
@@ -56,6 +107,9 @@ input {
   overflow-wrap: break-word;
   word-wrap: break-word;
   white-space: normal;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none; 
 }
 
 .tags {
@@ -78,12 +132,27 @@ input {
 
   gap: 2px;
 
+  text-decoration: none;
+
   background-color: #0D1117;
+  color: #C9D1D9;
   box-shadow: 2px 2px #020202;
+
+  transition: scale 0.5s, margin-right 0.4s, margin-left 0.4s;
+}
+
+.tag:hover {
+  scale: 1.14;
+  margin-right: 6px;
+  margin-left: 6px;
+  color: white;
 }
 
 .tag h6 {
   margin-right: 5px;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 .tag img {
