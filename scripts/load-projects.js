@@ -2,15 +2,22 @@ const projectGrid = document.getElementById("projects");
 
 async function loadProjects() {
   try {
-    const response = await fetch('./json/projects.json');
-    const projects = await response.json();
+    const projectsResponse = await fetch('./json/projects.json');
+    const projects = await projectsResponse.json();
+
+    const tagImagesResponse = await fetch('./json/tags.json');
+    const tags = await tagImagesResponse.json();
 
     Object.values(projects).forEach(project => {
       tagHTML = ``;
+
       project.tags.forEach(tag => {
+        const tagData = tags[tag];
+        if (!tagData) return;
+
         tagHTML += `
           <a class="tag" href="https://www.python.org" target="_blank">
-            <img src="images/coding-lang-icons/python-original.svg" alt="">
+            <img src="${tagData.image}" alt="">
             <h6>${tag}</h6>
           </a>`;
       });
