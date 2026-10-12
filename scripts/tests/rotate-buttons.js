@@ -3,7 +3,8 @@ const rect = button1.getBoundingClientRect();
 
 const button2 = document.getElementById("test2");
 
-const capRot = 30;
+const capRot = 25;
+const perspectiveValue = 100;
 
 document.addEventListener('mousemove', (e) => {
   const x = e.clientX;
@@ -23,8 +24,8 @@ document.addEventListener('mousemove', (e) => {
   xCen = (xNorm * 2) -1;
   yCen = (yNorm * 2) - 1;
 
-  targetX = -yCen * capRot;
+  targetX = yCen * capRot;
   targetY = xCen * capRot;
 
-  button1.style.transform = `rotateX(${targetX}deg) rotateY(${targetY}deg)`;
+  button1.style.transform = `perspective(${perspectiveValue}px) rotateX(${targetX}deg) rotateY(${targetY}deg)`;
 });
