@@ -14,9 +14,9 @@ async function loadProjects() {
       project.tags.forEach(tag => {
         const tagData = tags[tag];
         if (!tagData) return;
-
+        
         tagHTML += `
-          <a class="tag" href="https://www.python.org" target="_blank">
+          <a class="tag" href="${tagData.link}" target="_blank">
             <img src="${tagData.image}" alt="">
             <h6>${tag}</h6>
           </a>`;

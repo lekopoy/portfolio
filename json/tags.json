@@ -1,20 +1,26 @@
 {
     "Python" : {
-        "image" : "images/coding-lang-icons/python-original.svg"
+        "image" : "images/coding-lang-icons/python-original.svg",
+        "link" : "https://www.python.org"
     },
     "Pygame" : {
-        "image" : "https://avatars.githubusercontent.com/u/80135573?s=200&v=4"
+        "image" : "https://avatars.githubusercontent.com/u/80135573?s=200&v=4",
+        "link" : "https://www.pygame.org/docs/"
     },
     "2d-game" : {
-        "image" : "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/svgs/solid/gamepad.svg"
+        "image" : "https://raw.githubusercontent.com/FortAwesome/Font-Awesome/14c65a3747d0f3b751f15831fc719236aea8729d/svgs/solid/gamepad.svg",
+        "link" : ""
     },
     "JavaScript" : {
-        "image" : "images/coding-lang-icons/javascript-original.svg"
+        "image" : "images/coding-lang-icons/javascript-original.svg",
+        "link" : "https://en.wikipedia.org/wiki/JavaScript"
     },
     "HTML" : {
-        "image" : "images/coding-lang-icons/html5-original-wordmark.svg"
+        "image" : "images/coding-lang-icons/html5-original-wordmark.svg",
+        "link" : "https://html.spec.whatwg.org/"
     },
     "CSS" : {
-        "image" : "images/coding-lang-icons/css3-original-wordmark.svg"
+        "image" : "images/coding-lang-icons/css3-original-wordmark.svg",
+        "link" : "https://www.w3.org/Style/CSS/Overview.en.html"
     }
 }
