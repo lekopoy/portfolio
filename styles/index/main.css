@@ -263,6 +263,6 @@ main {
     width: 300px;
   }
   .intro-me .image .img::before {
-    background-image: url('../../images/meAgain.png');
+    background-image: url('../../images/meAgain.jpg');
   }
 }
