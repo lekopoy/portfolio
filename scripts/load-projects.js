@@ -25,7 +25,7 @@ async function loadProjects() {
         <div class="project-card">
           <img class="project-image" src="images/project-icons/${project.image}" alt="">
           <div class="info">
-            <h1>${project.name}</h1>
+            <a href="${project.repo}" target="_blank"><h1>${project.name}</h1></a>
             <p>${project.description}</p>
             <div class="tags">
               ${tagHTML}

@@ -3,18 +3,21 @@
         "name" : "Flappy Bird",
         "image" : "flappyBird.png",
         "description" : "The is a Flappy Bird clone coded in Python. It uses the Pygame framework to run.",
-        "tags" : ["Python", "Pygame", "2d-game"]
+        "tags" : ["Python", "Pygame", "2d-game"],
+        "repo" : "https://github.com/lekopoy/flappyBird"
     },
     "2" : {
         "name" : "LMS",
         "image" : "LMS.png",
         "description" : "The is Learning Management System I made as my own redesign of Edsby.",
-        "tags" : ["HTML", "CSS", "JavaScript"]
+        "tags" : ["HTML", "CSS", "JavaScript"],
+        "repo" : ""
     },
     "3" : {
         "name" : "RPG Game",
         "image" : "RPG.png",
         "description" : "A 2d-RPG game I'm working on, simply as a practice project.",
-        "tags" : ["Python", "Pygame", "2d-game"]
+        "tags" : ["Python", "Pygame", "2d-game"],
+        "repo" : "https://github.com/lekopoy/RPG-Practice-Game"
     }
 }
