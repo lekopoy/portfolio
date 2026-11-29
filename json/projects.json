@@ -10,5 +10,11 @@
         "image" : "LMS.png",
         "description" : "The is Learning Management System I made as my own redesign of Edsby.",
         "tags" : ["HTML", "CSS", "JavaScript"]
+    },
+    "3" : {
+        "name" : "RPG Game",
+        "image" : "RPG.png",
+        "description" : "A 2d-RPG game I'm working on, simply as a practice project.",
+        "tags" : ["Python", "Pygame", "2d-game"]
     }
 }
