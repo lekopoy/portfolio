@@ -151,7 +151,7 @@ input:focus {
   color: #C9D1D9;
   box-shadow: 2px 2px #020202;
 
-  transition: scale 0.5s, margin-right 0.4s, margin-left 0.4s;
+  transition: scale 0.5s, margin-right 0.4s, margin-left 0.4s !important;
 }
 
 .tag:hover {
