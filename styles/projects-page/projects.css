@@ -175,3 +175,87 @@ input:focus {
 footer {
   display: none !important;
 }
+
+@media screen and (max-width: 1536px) {
+  .tag {
+    height: 15px;
+    min-width: 40px;
+  }
+  .tag img {
+    width: 15px;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .projects {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tag {
+    height: 20px;
+    min-width: 45px;
+  }
+  .tag img {
+    width: 20px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
+  .project-card .info p {
+    max-width: 60%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
+  .project-card .info p {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .project-card .info p {
+    font-size: 14px;
+  }
+  .tag img {
+    width: 15px;
+  }
+  .tag {
+    height: 15px;
+  }
+}
+
+@media screen and (max-width: 442px) {
+  .project-card .info p {
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  .project-card .info h1 {
+    font-size: 26px;
+  }
+  .project-card {
+    border-radius: 20px;
+  }
+  .project-card .project-image {
+    width: 109px;
+    height: 140px;
+    border-radius: 20px;
+  }
+  .tag img {
+    width: 13px;
+    max-width: 70px;
+  }
+  .tag {
+    height: 13px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .tags > :nth-child(n+3) {
+    display: none;
+  }
+}

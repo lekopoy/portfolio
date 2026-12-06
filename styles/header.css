@@ -79,12 +79,6 @@ header a:hover {
     padding-right: 5px;
   }
   header a {
-    font-size: 12px;
-  }
-}
-
-@media screen and (max-width: 400px) {
-  header a {
-    font-size: 11px;
+    font-size: 14px;
   }
 }

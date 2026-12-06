@@ -9,7 +9,7 @@
     "2" : {
         "name" : "LMS",
         "image" : "LMS.png",
-        "description" : "The is Learning Management System I made as my own redesign of Edsby.",
+        "description" : "The is a Learning Management System I'm working on, currently unavaliable.",
         "tags" : ["HTML", "CSS", "JavaScript"],
         "repo" : ""
     },
