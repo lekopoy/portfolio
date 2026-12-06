@@ -41,6 +41,28 @@ input:focus {
   color: white;
 }
 
+@media (hover: hover) {
+  .tag:hover {
+    scale: 1.14;
+    margin-right: 6px;
+    margin-left: 6px;
+    color: white;
+  }
+  .project-card .info h1:hover {
+    text-decoration: underline;
+  }
+  .project-card:hover .info a {
+    text-decoration: none;
+    color: rgb(240, 239, 239);
+  }
+  .project-card:hover {
+    background-color: rgb(8, 12, 17);
+    box-shadow: 4px 4px 10px #026eeb;
+    color: rgb(240, 239, 239);
+    cursor: pointer;
+  }
+}
+
 .projects {
   margin-top: 25px;
   padding: 20px;
@@ -67,13 +89,6 @@ input:focus {
   transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
 }
 
-.project-card:hover {
-  background-color: rgb(8, 12, 17);
-  box-shadow: 4px 4px 10px #026eeb;
-  color: rgb(240, 239, 239);
-  cursor: pointer;
-}
-
 .project-card .project-image {
   object-fit: cover;
   width: 125px;
@@ -98,20 +113,11 @@ input:focus {
   transition: color 0.3s;
 }
 
-.project-card:hover .info a {
-  text-decoration: none;
-  color: rgb(240, 239, 239);
-}
-
 .project-card .info h1 {
   margin: 6px 0;
   -webkit-user-select: none;
   -ms-user-select: none;
   user-select: none; 
-}
-
-.project-card .info h1:hover {
-  text-decoration: underline;
 }
 
 .project-card .info p {
@@ -152,13 +158,6 @@ input:focus {
   box-shadow: 2px 2px #020202;
 
   transition: scale 0.5s, margin-right 0.4s, margin-left 0.4s !important;
-}
-
-.tag:hover {
-  scale: 1.14;
-  margin-right: 6px;
-  margin-left: 6px;
-  color: white;
 }
 
 .tag h6 {

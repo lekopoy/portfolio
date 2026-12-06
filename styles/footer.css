@@ -73,17 +73,11 @@ footer .hyperlinks a {
   box-shadow: 2px 2px #3e98ff;
 }
 
-footer .hyperlinks a:hover {
-  color: #77b7ff;
-  cursor: pointer;
-}
-
-@media screen and (max-width: 1536px) {
-
-}
-
-@media screen and (max-width: 1280px) {
-
+@media (hover: hover) {
+  footer .hyperlinks a:hover {
+    color: #77b7ff;
+    cursor: pointer;
+  }
 }
 
 @media screen and (max-width: 1020px) {
