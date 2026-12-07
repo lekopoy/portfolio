@@ -7,8 +7,8 @@ body {
 
   overflow-y: hidden;
 
-  background-color: #0D1117;
-  background-image: url("../../images/blob-scene-haikei.svg");
+  background-color: #F4A261;
+  background-image: url(../../images/5530232.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -23,7 +23,7 @@ body {
   width: 400px;
   height: 96px;
   background-color: #3131313f;
-  border: #43aaff75 2px solid;
+  border: #1E2D3D 2px solid;
 
   border-radius: 8px 32px 8px 16px;
 
@@ -42,7 +42,7 @@ body {
   height: 70px;
   text-decoration: none;
   color: rgb(78, 77, 77);
-  background-color: #ffdbad77;
+  background-color: #FAF3EB;
   padding: 4px;
   border-radius: 16px;
 
@@ -64,12 +64,12 @@ body {
 
 .button:hover {
   scale: 1.04;
-  background-color: #0f142448;
+  background-color: #e0d9d1;
   color: rgb(0, 0, 0);
 }
 
 .button:hover .text {
-  text-shadow: 2px 2px rgb(12, 145, 127);
+  text-shadow: 2px 2px #C96A4B;
 }
 
 /*ffcaa4*/
