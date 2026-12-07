@@ -24,6 +24,8 @@ document.addEventListener('mousemove', (e) => {
   xCen = (xNorm * 2) -1;
   yCen = (yNorm * 2) - 1;
 
+  if (yCen < 0) yCen *= -1;
+
   targetX = yCen * capRot;
   targetY = xCen * capRot;
 
